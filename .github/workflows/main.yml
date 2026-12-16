@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip source
-        run: unzip -o ADVANCED-GAME-TURBO-source.zip
+        run: unzip -o ADVANCED-GAME-TURBO-v2.0-source.zip
       - uses: actions/setup-java@v4
         with:
           java-version: '17'
@@ -23,5 +23,5 @@ jobs:
         run: gradle assembleRelease
       - uses: actions/upload-artifact@v4
         with:
-          name: ADVANCED-GAME-TURBO-apk
+          name: ADVANCED-GAME-TURBO-v2-apk
           path: app/build/outputs/apk/release/*.apk
